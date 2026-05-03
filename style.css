@@ -1,0 +1,48 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+#main-title {
+  color: cyan;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin-bottom: 30px;
+}
+
+.section-title {
+  color: #4CAF50; 
+  margin-top: 15px;
+}
+
+.h1 {
+  font-style: italic;
+  font-weight: bold;
+  font-size: 2.2rem;
+  margin: 25px 0;
+  color: white;
+}
+
+.card {
+  border: 2px solid rgb(47, 92, 92);
+  padding: 30px;
+  width: 400px;
+  background-color: rgb(51, 50, 35);
+  line-height: 1.6;
+  text-align: left;
+}
+
+p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+hr {
+  border: 250;
+  border-top: 75px solid rgba(255, 255, 255, 0.2);
+  margin: 25px 0;
+}
